@@ -5,6 +5,7 @@
 #+OPTIONS: auto-id:t
 
 #+BEGIN_SRC emacs-lisp
+;;; -*- lexical-binding: t; -*-
 (provide 'eos-ivy)
 #+END_SRC
 

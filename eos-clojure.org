@@ -4,6 +4,7 @@
 #+SETUPFILE: ~/eos/setupfiles/eos.setup
 
 #+BEGIN_SRC emacs-lisp
+;;; -*- lexical-binding: t; -*-
 (provide 'eos-clojure)
 #+END_SRC
 

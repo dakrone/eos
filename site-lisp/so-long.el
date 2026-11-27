@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;;; so-long.el --- Say farewell to performance problems with minified code.
 ;;
 ;; Author: Phil S.

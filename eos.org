@@ -159,6 +159,7 @@ so a debugger is entered if there's a problem. These get unset after everything
 loads successfully.
 
 #+BEGIN_SRC emacs-lisp
+;;; -*- lexical-binding: t; -*-
 (setq debug-on-error t)
 (setq debug-on-quit t)
 #+END_SRC

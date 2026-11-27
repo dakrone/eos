@@ -4,6 +4,7 @@
 #+SETUPFILE: ~/eos/setupfiles/eos.setup
 
 #+BEGIN_SRC emacs-lisp
+;;; -*- lexical-binding: t; -*-
 (provide 'eos-writing)
 #+END_SRC
 
@@ -234,7 +235,7 @@ and starting offset to number lines in rectangular-selection mode:
     (setq end (point-marker))
     (delete-rectangle start end)
     (goto-char start)
-    (loop with column = (current-column)
+    (cl-loop with column = (current-column)
           while (and (<= (point) end) (not (eobp)))
           for i from from   do
           (move-to-column column t)
