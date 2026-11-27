@@ -417,6 +417,7 @@ And searching through files
 
 #+BEGIN_SRC emacs-lisp
 (use-package helm-ag
+  :disabled t
   :ensure t)
 #+END_SRC
 
@@ -424,6 +425,7 @@ Best way to search in a buffer ever
 
 #+BEGIN_SRC emacs-lisp
 (use-package helm-swoop
+  :disabled t
   :ensure t
   :bind (("M-i" . helm-swoop)
          ("M-I" . helm-swoop-back-to-last-point)
