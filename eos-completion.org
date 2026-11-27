@@ -36,10 +36,10 @@ completion.
 (use-package hippie-exp
   :init
   ;; force hippie-expand completions to be case-sensitive
-  (defadvice hippie-expand (around hippie-expand-case-fold activate)
-    "Try to do case-sensitive matching (not effective with all functions)."
-    (let ((case-fold-search nil))
-      ad-do-it))
+  ;; (defadvice hippie-expand (around hippie-expand-case-fold activate)
+  ;;   "Try to do case-sensitive matching (not effective with all functions)."
+  ;;   (let ((case-fold-search nil))
+  ;;     ad-do-it))
 
   :config
   (setq hippie-expand-try-functions-list

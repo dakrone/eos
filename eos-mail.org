@@ -295,8 +295,7 @@ passed in. Also supports ignoring the msg at the point."
       ;; - when the index is updated (this runs when mu4e is running)
       (add-hook 'mu4e-index-updated-hook 'mlh-mu4e-notify)
       ;; - after mail is processed (try to make the icon go away)
-      (defadvice mu4e-mark-execute-all
-          (after mu4e-mark-execute-all-notify activate) 'mlh-mu4e-notify)
+      (advice-add 'mu4e-mark-execute-all :after #'mlh-mu4e-notify)
       ;; - when a message is opened (try to make the icon go away)
       (add-hook 'mu4e-view-mode-hook 'mlh-mu4e-notify)
       ;; wrap lines
